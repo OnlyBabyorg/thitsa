@@ -1,0 +1,207 @@
+:root {
+  --primary: #2c3e50;
+  --accent: #3498db;
+  --success: #27ae60;
+  --error: #c0392b;
+  --bg: #f4f6f9;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg);
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+h1 {
+  text-align: center;
+  color: var(--primary);
+}
+
+/* Score */
+.score-board {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: var(--primary);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  z-index: 100;
+}
+
+/* Question Card */
+.question-card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+  background: #fff;
+}
+.q-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  font-weight: 500;
+  font-size: 1.1em;
+}
+.q-num {
+  background: var(--accent);
+  color: white;
+  padding: 2px 10px;
+  border-radius: 4px;
+  height: fit-content;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+/* Xử lý ảnh trong đề */
+.q-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 15px auto;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Xử lý bảng trong đề */
+.q-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  font-size: 0.9em;
+}
+.q-table th,
+.q-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+.q-table th {
+  background-color: #f8f9fa;
+}
+
+/* Buttons */
+.options-list {
+  list-style: none;
+  padding: 0;
+}
+.option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px;
+  margin-bottom: 8px;
+  border: 2px solid #eee;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.option-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: #f8fcfd;
+}
+
+.correct {
+  background: #d4edda !important;
+  border-color: var(--success) !important;
+  color: #155724;
+  font-weight: bold;
+}
+.incorrect {
+  background: #f8d7da !important;
+  border-color: var(--error) !important;
+  opacity: 0.7;
+}
+
+/* Explanation */
+.explanation {
+  margin-top: 15px;
+  padding: 15px;
+  background: #fff3cd;
+  border-left: 4px solid #ffc107;
+  border-radius: 4px;
+  display: none;
+  font-size: 0.95em;
+}
+/* ... (Giữ nguyên các style cũ) ... */
+
+/* Style cho nút Nộp bài to bự */
+.submit-all-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: var(--primary);
+  color: white;
+  font-size: 1.2em;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 30px;
+  transition: 0.3s;
+}
+.submit-all-btn:hover {
+  background: #34495e;
+  transform: translateY(-2px);
+}
+
+/* Style cho đáp án đang được chọn (chưa nộp) */
+.option-btn.selected {
+  background-color: #d6eaf8; /* Màu xanh nhạt */
+  border-color: #3498db;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+/* Hộp kết quả tổng quan */
+.result-box {
+  background: #d4edda;
+  border: 2px solid #c3e6cb;
+  color: #155724;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  text-align: center;
+  animation: fadeIn 0.5s;
+}
+/* Style cho bảng thống kê */
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  font-size: 0.95em;
+}
+.stats-table th,
+.stats-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+  vertical-align: middle;
+}
+.stats-table th {
+  background-color: #f1f3f5;
+  font-weight: 600;
+}
+/* Ô input nằm trong bảng */
+.table-input {
+  width: 60px;
+  padding: 5px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+.table-input:focus {
+  border-color: var(--accent);
+  outline: none;
+}

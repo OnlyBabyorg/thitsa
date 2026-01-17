@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luyện Thi Trắc Nghiệm</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [
+            ["$", "$"],
+            ["\\(", "\\)"],
+          ],
+          displayMath: [
+            ["$$", "$$"],
+            ["\\[", "\\]"],
+          ],
+          processEscapes: true,
+        },
+        options: {
+          ignoreHtmlClass: "tex2jax_ignore",
+          processHtmlClass: "tex2jax_process",
+        },
+      };
+    </script>
+    <script
+      id="MathJax-script"
+      async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+    ></script>
+  </head>
+  <body>
+    <div class="score-board">Điểm: <span id="score">0</span></div>
+
+    <div class="container">
+      <h1>design by Miu</h1>
+      <div id="quiz-container"></div>
+    </div>
+    <div class="container">
+      <h1>HAVE A GOOD UNDERSTANDING!</h1>
+
+      <div id="result-area" class="result-box" style="display: none">
+        <h2>
+          Kết quả: <span id="final-score">0</span>/<span id="total-questions"
+            >0</span
+          >
+        </h2>
+        <p id="motivational-message"></p>
+      </div>
+
+      <div id="quiz-container"></div>
+
+      <button id="submit-btn" class="submit-all-btn" onclick="submitQuiz()">
+        Nộp Bài
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
